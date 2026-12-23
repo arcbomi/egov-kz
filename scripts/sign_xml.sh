@@ -10,7 +10,7 @@ fi
 
 P12_PATH="$1"
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-CP="$(find "$HOME/.config/NCALayer/ncalayer-cache" -name 'bundle.jar' 2>/dev/null | paste -sd:)"
+CP="$(find "$HOME/.config/NCALayer/ncalayer-cache" -name 'bundle.jar' 2>/dev/null | paste -sd: || true)"
 
 if [ -z "$CP" ]; then
   echo "ERROR: NCALayer Kalkan JARs not found in $HOME/.config/NCALayer/ncalayer-cache" >&2
