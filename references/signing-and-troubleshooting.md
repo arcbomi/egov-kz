@@ -5,7 +5,7 @@
 For signing dynamic XML payloads on `egov.kz` (outside login):
 - Read the `/eGov` password from KeePassXC into a short-lived shell variable and pipe XML to [sign_xml.sh](../scripts/sign_xml.sh):
   ```bash
-  printf '%s' "$XML" | NCALAYER_PASS="$password" ~/.gemini/config/skills-lazy/user/egov-kz/scripts/sign_xml.sh "<PATH_TO_P12>"
+  printf '%s' "$XML" | NCALAYER_PASS="$password" ~/.gemini/config/skills-lazy/kz-edu/egov-kz/scripts/sign_xml.sh "<PATH_TO_P12>"
   ```
 - For portals requiring native `CMS`/`CAdES` signing, start NCALayer with [ensure_ncalayer.sh](../scripts/ensure_ncalayer.sh).
 
